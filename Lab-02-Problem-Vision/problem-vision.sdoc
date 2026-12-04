@@ -1,0 +1,35 @@
+[DOCUMENT]
+TITLE: Lab 2 - Problem Statement and Vision - UniRide
+AUTHOR: Zarak Afridi
+
+[SECTION]
+TITLE: Problem Statement
+TEXT: >>>
+Students and staff reach campus on about 25 university buses.
+Seats are registered on paper, fees are paid at the accounts counter,
+and nobody can tell where a bus is or whether it is full.
+Passengers wait at stops without information, some routes run
+overcrowded while others run nearly empty, and each month fee
+disputes consume the time of the transport in-charge and accounts staff.
+Parents cannot tell whether a child has boarded.
+The university has no reliable data on demand per route, so it
+cannot plan its fleet.
+<<<
+
+[SECTION]
+TITLE: Vision
+TEXT: >>>
+For students, staff and parents who need dependable daily transport,
+UniRide is a campus transport management system that lets users
+book a seat, see fee status and follow bus status in one place.
+Unlike paper registers and counter payments, UniRide gives the
+transport office live seat availability and demand data for every route.
+<<<
+
+[SECTION]
+TITLE: Objectives
+TEXT: >>>
+1. Faster seat registration - From 3 days to under 1 hour
+2. Fewer fee disputes - At least 70% fewer within two terms
+3. Less overcrowding - Under 5% trips with more passengers than seats
+<<<
